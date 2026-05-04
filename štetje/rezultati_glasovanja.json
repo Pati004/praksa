@@ -1,0 +1,346 @@
+[
+  {
+    "timestamp": "2026-04-20T09:05:14.823188",
+    "mode": "hands",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:05:44.942114",
+    "mode": "cards",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 6,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:06:15.123305",
+    "mode": "cards",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 5,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:06:23.112831",
+    "mode": "cards",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 6,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:09:26.364320",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 2,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:09:56.471523",
+    "mode": "cards",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 8,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:10:26.710826",
+    "mode": "cards",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 1,
+    "votes_against": 9,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:10:28.646071",
+    "mode": "cards",
+    "total_persons": 0,
+    "raised_hands": 0,
+    "votes_for": 1,
+    "votes_against": 3,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T09:15:00.872673",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:15:31.030300",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:16:01.203356",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:16:21.532629",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:18:09.186006",
+    "mode": "cards",
+    "total_persons": 2,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 2
+  },
+  {
+    "timestamp": "2026-04-20T09:18:39.349299",
+    "mode": "cards",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:19:09.535833",
+    "mode": "cards",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:19:39.740044",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:20:09.884150",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:20:40.034329",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:20:40.441852",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:24:05.914230",
+    "mode": "hands",
+    "total_persons": 2,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 2
+  },
+  {
+    "timestamp": "2026-04-20T09:24:36.073167",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T09:24:36.283744",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T11:57:23.126392",
+    "mode": "hands",
+    "total_persons": 2,
+    "raised_hands": 2,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 2
+  },
+  {
+    "timestamp": "2026-04-20T11:57:53.268183",
+    "mode": "cards",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 1,
+    "abstained": 0
+  },
+  {
+    "timestamp": "2026-04-20T11:58:08.772334",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T11:58:14.394275",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:40:39.969604",
+    "topic": "volitve",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:40:44.191869",
+    "topic": "volitve",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:40:49.819547",
+    "topic": "volitve",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:42:16.401197",
+    "topic": "volitve",
+    "mode": "cards",
+    "total_persons": 3,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 3
+  },
+  {
+    "timestamp": "2026-04-20T12:42:21.024241",
+    "topic": "volitve",
+    "mode": "cards",
+    "total_persons": 2,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 2
+  },
+  {
+    "timestamp": "2026-04-20T12:42:41.150530",
+    "topic": "rrrr",
+    "mode": "hands",
+    "total_persons": 2,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 2
+  },
+  {
+    "timestamp": "2026-04-20T12:42:47.783161",
+    "topic": "rrrr",
+    "mode": "hands",
+    "total_persons": 2,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 2
+  },
+  {
+    "timestamp": "2026-04-20T12:43:20.957651",
+    "topic": "rrr",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:43:23.758564",
+    "topic": "rrr",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:44:43.904390",
+    "topic": "aaa",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 1,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  },
+  {
+    "timestamp": "2026-04-20T12:44:46.499935",
+    "topic": "aaa",
+    "mode": "hands",
+    "total_persons": 1,
+    "raised_hands": 0,
+    "votes_for": 0,
+    "votes_against": 0,
+    "abstained": 1
+  }
+]

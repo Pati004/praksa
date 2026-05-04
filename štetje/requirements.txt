@@ -1,0 +1,6 @@
+# Vizualni glasovalni sistem – odvisnosti
+# Namestitev: pip install -r requirements.txt
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
